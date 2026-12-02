@@ -15,7 +15,7 @@ export function SiteFooter() {
         <span>
           <BrandMark iconSize={20} wordmarkSize={12} />
         </span>
-        <span>Marketing de aquisição · Tecnologia · IA</span>
+        <span>Tráfego pago · Estratégia digital · Tecnologia · IA</span>
         <SecurityStatus />
         <SafeBrowsingStatus />
         <SocialLinks />

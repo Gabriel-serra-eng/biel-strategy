@@ -43,7 +43,7 @@ export function SafeBrowsingStatus() {
       title="Abre a verificação oficial deste domínio em transparencyreport.google.com."
     >
       <span className="fim-safebrowsing-label">
-        <span aria-hidden="true">✓</span> Google Safe Browsing
+        <span aria-hidden="true">✓</span> Navegação Segura do Google
       </span>
       <span className="fim-safebrowsing-status">Verificar status de segurança →</span>
     </a>

@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Serviços de Marketing e Tráfego Pago | Gabriel Serra · Biel Strategy",
   description:
-    "Estratégia de marketing digital e aquisição de clientes, tráfego pago com Google Ads e Meta Ads, landing pages para conversão e rastreamento e mensuração.",
+    "Tráfego pago e estratégia digital para atrair clientes: Google Ads e Meta Ads, landing pages para conversão e rastreamento e mensuração.",
   path: "/servicos",
 });
 

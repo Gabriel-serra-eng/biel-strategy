@@ -85,12 +85,12 @@ const jsonLd = {
       founder: {
         "@type": "Person",
         name: "Gabriel Serra",
-        jobTitle: "Estrategista de marketing e aquisição de clientes",
+        jobTitle: "Estrategista de tráfego pago e estratégia digital",
       },
       knowsAbout: [
         "Marketing digital",
         "Estratégia de marketing",
-        "Aquisição de clientes",
+        "Estratégia digital",
         "Tráfego pago",
         "Google Ads",
         "Meta Ads",

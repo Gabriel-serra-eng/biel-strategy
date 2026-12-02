@@ -92,7 +92,7 @@ export interface NivelStack {
 }
 
 export const NIVEIS: NivelStack[] = [
-  { t: "Aquisição", d: "Atrair as pessoas certas" },
+  { t: "Atração", d: "Atrair as pessoas certas" },
   { t: "Conversão", d: "Landing pages e formulários sob medida" },
   { t: "Dados", d: "Rastreamento e mensuração para decidir" },
   { t: "Automação", d: "Menos trabalho manual" },
@@ -210,7 +210,7 @@ export const CASOS: Caso[] = [
         "Eu entro para descobrir onde ele está, transformar dados em estratégia e usar marketing, tecnologia e IA para construir o caminho até o resultado.",
       texto2: "Não se trata apenas de colocar anúncios no ar.",
       texto3:
-        "É entender o seu negócio, o seu público, suas oportunidades e aquilo que pode estar sendo desperdiçado — e transformar isso em uma operação de aquisição capaz de evoluir com os dados.",
+        "É entender o seu negócio, o seu público, suas oportunidades e aquilo que pode estar sendo desperdiçado — e transformar isso em uma operação de tráfego pago capaz de evoluir com os dados.",
       reforco1: "Você já tem potencial.",
       tag: "Conversa estratégica",
       botao: "→ Quero descobrir meu potencial",
@@ -249,7 +249,7 @@ export const CASOS: Caso[] = [
       titulo: "Do clique ao lead.",
       texto1: "Não basta comprar tráfego.",
       texto2: "É preciso ter uma estrutura preparada para recebê-lo e transformá-lo em oportunidade.",
-      botao: "→ Quero construir minha estrutura de aquisição",
+      botao: "→ Quero construir minha estrutura de tráfego pago",
     },
   },
 ];
@@ -286,7 +286,7 @@ export const LEGACY_HASH_ROUTES: Record<string, string> = {
 
 /** Texto de apresentação (antes no Método da página única) — agora abre a área Sobre. */
 export const SOBRE_LEDE =
-  "Ajudo empresas a atrair clientes com estratégia de marketing digital e tráfego pago, organizando a aquisição do primeiro clique até a conversa comercial. Cada negócio tem um contexto, um público e um momento diferentes, por isso não existe estratégia pronta que sirva para todos. Primeiro entendo o seu cenário. Depois defino o caminho.";
+  "Ajudo empresas a atrair clientes com tráfego pago e estratégia digital, organizando todo o caminho do primeiro clique até a conversa comercial. Cada negócio tem um contexto, um público e um momento diferentes, por isso não existe estratégia pronta que sirva para todos. Primeiro entendo o seu cenário. Depois defino o caminho.";
 
 export interface Servico {
   slug: string;
@@ -301,9 +301,9 @@ export interface Servico {
 export const SERVICOS: Servico[] = [
   {
     slug: "estrategia-de-marketing-digital",
-    name: "Estratégia de marketing digital e aquisição de clientes",
+    name: "Tráfego pago e estratégia digital",
     description:
-      "Diagnóstico do negócio, definição de canais e mensagem, e estratégia de aquisição de clientes construída a partir do contexto de cada empresa.",
+      "Diagnóstico do negócio, definição de canais e mensagem, e estratégia digital construída a partir do contexto de cada empresa para atrair clientes.",
   },
   {
     slug: "trafego-pago",
@@ -332,7 +332,7 @@ export const WHATSAPP_URL = "https://wa.me/5511920115354";
  *  alimentam o rodapé, a área Contato e o sameAs do JSON-LD (liga os perfis ao site no Google). */
 export const SOCIAL_LINKS = [
   { nome: "Instagram", url: "https://www.instagram.com/biel.strategy/" },
-  { nome: "Facebook", url: "https://www.facebook.com/profile.php?id=61589132464151" },
+  { nome: "Facebook", url: "https://www.facebook.com/bielstrategy.trafegopago" },
 ] as const;
 
 /**

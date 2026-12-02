@@ -9,7 +9,7 @@ interface MarketingProps {
 
 export function Marketing({ n = "02", titleAs: H = "h2" }: MarketingProps) {
   return (
-    <Section id="marketing" n={n} label="Estratégia de aquisição" className="sec-mkt">
+    <Section id="marketing" n={n} label="Tráfego pago e estratégia" className="sec-mkt">
       <div className="mkt-open">
         <Reveal>
           <H className="mega">
@@ -24,7 +24,7 @@ export function Marketing({ n = "02", titleAs: H = "h2" }: MarketingProps) {
 
       <div className="funil">
         <Reveal className="funil-head">
-          <Kicker tone="accent">O funil de aquisição</Kicker>
+          <Kicker tone="accent">O funil do tráfego pago</Kicker>
           <h3>
             Aparecer. Atrair. <span className="ac">Converter.</span>
           </h3>

@@ -20,13 +20,13 @@ export function SecurityStatus() {
     async function run() {
       const found: string[] = [];
       const isHttps = window.location.protocol === "https:";
-      if (isHttps) found.push("HTTPS Encrypted");
+      if (isHttps) found.push("Conexão criptografada (HTTPS)");
 
       const hasInsecureResource = Array.from(document.querySelectorAll("[src],[href]")).some((el) => {
         const url = el.getAttribute("src") || el.getAttribute("href") || "";
         return url.startsWith("http://");
       });
-      if (isHttps && !hasInsecureResource) found.push("No Mixed Content");
+      if (isHttps && !hasInsecureResource) found.push("Sem conteúdo inseguro");
 
       try {
         const res = await fetch(window.location.origin + "/", { method: "HEAD", cache: "no-store" });
@@ -36,7 +36,7 @@ export function SecurityStatus() {
           "referrer-policy",
           "x-frame-options",
         ].some((header) => res.headers.get(header));
-        if (hasSecurityHeader) found.push("Security Headers Present");
+        if (hasSecurityHeader) found.push("Cabeçalhos de segurança ativos");
       } catch {
         // Sem rede ou bloqueado: não afirma nada sobre cabeçalhos que não pôde confirmar.
       }
@@ -56,9 +56,9 @@ export function SecurityStatus() {
     <span
       className="fim-security"
       title="Verificações reais feitas pelo navegador nesta página — não é um selo ou certificação de terceiros."
-      aria-label={`Security status: ${checks.join(", ")}. Verificação feita em tempo real por este navegador.`}
+      aria-label={`Status de segurança: ${checks.join(", ")}. Verificação feita em tempo real por este navegador.`}
     >
-      <span className="fim-security-label">Security Status</span>
+      <span className="fim-security-label">Status de segurança</span>
       {checks.map((c) => (
         <span key={c} className="fim-security-check">
           <span aria-hidden="true">✓</span> {c}

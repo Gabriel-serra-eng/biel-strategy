@@ -325,7 +325,7 @@ export function Casos({ n = "03", titleAs = "h2" }: CasosProps) {
 
         {c.expansao ? (
           <div className="caso-block">
-            <span className="caso-l">Expansão de aquisição</span>
+            <span className="caso-l">Expansão dos anúncios</span>
             <div className="visao-grid">
               {c.expansao.map((e) => (
                 <div key={e.canal} className="vc">
