@@ -5,7 +5,7 @@ import { CONSENT_VERSION } from "@/data/leadForm";
 import { OG_IMAGE } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Política de Privacidade | Biel Strategy",
+  title: "Política de Privacidade | Gabriel Serra · Biel Strategy",
   description:
     "Como o Biel Strategy coleta, usa e armazena os dados enviados pelo formulário de contato.",
   alternates: {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   },
   // O openGraph da página substitui por completo o do layout, então repete os campos do site.
   openGraph: {
-    title: "Política de Privacidade | Biel Strategy",
+    title: "Política de Privacidade | Gabriel Serra · Biel Strategy",
     description:
       "Como o Biel Strategy coleta, usa e armazena os dados enviados pelo formulário de contato.",
     url: "/politica-de-privacidade",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Política de Privacidade | Biel Strategy",
+    title: "Política de Privacidade | Gabriel Serra · Biel Strategy",
     description:
       "Como o Biel Strategy coleta, usa e armazena os dados enviados pelo formulário de contato.",
     images: [OG_IMAGE.url],

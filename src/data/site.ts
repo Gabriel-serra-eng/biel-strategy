@@ -359,7 +359,7 @@ export const OG_IMAGE = {
 };
 
 export const SITE_META = {
-  title: "Marketing de Aquisição e Tráfego Pago | Biel Strategy",
+  title: "Gabriel Serra | Biel Strategy — Contrate tráfego pago e estratégia digital para negócios locais",
   description:
     "Estratégia de marketing digital para empresas no Brasil e para brasileiros no exterior: Google Ads, Meta Ads, landing pages e rastreamento para gerar leads e converter.",
 };

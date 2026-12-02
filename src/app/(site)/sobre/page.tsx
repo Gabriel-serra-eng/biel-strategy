@@ -8,7 +8,7 @@ import { SOBRE_LEDE } from "@/data/site";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Sobre Gabriel Serra | Biel Strategy",
+  title: "Sobre | Gabriel Serra · Biel Strategy",
   description:
     "Gabriel Serra, estrategista de marketing e aquisição de clientes: estratégia de marketing digital e tráfego pago, tecnologia que sustenta a estratégia, IA como apoio e formação.",
   path: "/sobre",

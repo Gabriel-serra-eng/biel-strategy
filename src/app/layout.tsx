@@ -65,7 +65,9 @@ const jsonLd = {
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
+      // Nome do site exibido pelo Google acima do título nos resultados de pesquisa.
       name: "Biel Strategy",
+      alternateName: "Gabriel Serra",
       url: SITE_URL,
       inLanguage: "pt-BR",
     },
