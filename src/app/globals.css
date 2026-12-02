@@ -279,7 +279,7 @@ p{margin:0;text-wrap:pretty}
 .caso-media{position:relative;aspect-ratio:1;border:1px solid var(--border-hairline);align-self:start}
 .media-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,var(--surface-card) 0 2px,var(--surface-page) 2px 14px)}
 .media-placeholder span{font:var(--weight-bold) 10px/1.4 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);text-align:center;max-width:70%}
-@media(max-width:860px){.caso{grid-template-columns:1fr}}
+@media(max-width:860px){.caso{grid-template-columns:1fr}.caso-media-wrap{order:-1;width:min(100%,calc(58svh * var(--ar,1)));margin:0 auto}}
 .caso-media-wrap{display:flex;flex-direction:column;gap:14px;align-self:start}
 .caso-media-wrap .caso-media{align-self:stretch;width:100%}
 .caso-media-photo{position:absolute;inset:0;background:var(--surface-page);overflow:hidden}
@@ -570,6 +570,18 @@ a.btn-primary:hover,a.btn-primary:focus{color:var(--white)}
 
 /* celular e tablet: rótulos em caixa alta com no mínimo 11px (legibilidade) */
 @media(max-width:1023px){.rf-path,.rf-etapa,.ss-t,.fase-w,.caso-tab-e,.caso-eixo,.caso-l,.caso-carrossel-count,.fim-meta span,.chapmark-l,.kicker,.lf-label,.nivel-n,.vc-st,.cert-inst,.garg-l{font-size:11px}}
+
+/* ===== experiência mobile (rodada 2) ===== */
+/* Método: no desktop cada fase tem 56vh para o trilho lateral acompanhar a rolagem; no celular
+   o trilho não aparece, então a altura fixa só criava espaço vazio (5 x 455px). */
+@media(max-width:860px){.fase{min-height:0;padding:28px 0}}
+/* Cards de expansão do case: 1 coluna em telas estreitas (2 colunas espremiam o texto). */
+@media(max-width:560px){.visao-grid{grid-template-columns:1fr}}
+/* iPhone dá zoom automático em campos com letra < 16px — vale quando o formulário voltar. */
+@media(max-width:640px){.lf-input{font-size:16px}}
+/* Toque: realce discreto na cor da marca e sem efeitos de hover "presos" depois do toque. */
+a,button{-webkit-tap-highlight-color:rgba(226,29,72,.18)}
+@media(hover:none){.wa-float:hover{transform:none;background:var(--surface-raised);box-shadow:var(--shadow-raised)}.kt-cta:hover{transform:none}.svc-card:hover{border-color:var(--border-hairline)}}
 
 /* faixa final: ações lado a lado */
 .cta-band-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:20px 28px}

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useRouter } from "next/navigation";
 import { Section, SectionTitle, Reveal, Callout, Pending, Button } from "@/components/ui";
 import { CASOS } from "@/data/site";
@@ -181,7 +181,12 @@ export function Casos({ n = "03", titleAs = "h2" }: CasosProps) {
               </Callout>
             ) : null}
           </div>
-          <div className="caso-media-wrap">
+          {/* --ar: proporção da mídia atual — no celular limita a largura de mídias verticais
+              (ver .caso-media-wrap em globals.css) para não ocuparem a tela inteira. */}
+          <div
+            className="caso-media-wrap"
+            style={{ "--ar": slides?.[activeSlide]?.aspect ?? 1 } as CSSProperties}
+          >
             <div
               className="caso-media"
               ref={frameRef}

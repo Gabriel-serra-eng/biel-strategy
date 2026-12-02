@@ -21,8 +21,11 @@ export function ApogeeVideo() {
     const v = ref.current;
     if (!v) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-    if (conn?.saveData) return;
+    // O vídeo tem ~6,4 MB: não baixa com "economia de dados" nem em conexão lenta (2G/3G).
+    // Nesses casos fica o fundo em gradiente carmesim da seção.
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } })
+      .connection;
+    if (conn?.saveData || /(^|-)(2g|3g)$/.test(conn?.effectiveType ?? "")) return;
 
     v.muted = true; // necessário para autoplay (o atributo muted não vem no HTML do servidor)
     const onPlaying = () => v.classList.add("on");
