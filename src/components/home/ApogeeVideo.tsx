@@ -45,7 +45,10 @@ export function ApogeeVideo() {
           v.pause();
         }
       },
-      { rootMargin: "300px 0px" },
+      // Sem margem antecipada: a seção começa logo abaixo da primeira tela, então qualquer margem
+      // fazia o vídeo de 6,4 MB baixar já na abertura da Home (visto no PageSpeed: 6,2 MB do vídeo).
+      // Só começa a baixar quando uma parte da seção realmente aparece na tela.
+      { rootMargin: "0px", threshold: 0.15 },
     );
     io.observe(v);
 
