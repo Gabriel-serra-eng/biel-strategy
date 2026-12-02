@@ -454,6 +454,12 @@ a.btn-primary:hover,a.btn-primary:focus{color:var(--white)}
 @keyframes pageEnter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
 /* rodapé comum */
+/* ícones sociais: pequenos e discretos (bem menos presença que o botão do WhatsApp) */
+.social{display:flex;align-items:center;gap:10px}
+.fim-meta .social{flex-direction:row;justify-content:center}
+.social a{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--border-hairline);border-radius:50%;color:var(--text-muted);transition:color .25s,border-color .25s,background-color .25s}
+.social a:hover{color:var(--white);border-color:var(--carmesim-500);background:rgba(226,29,72,.12)}
+.social svg{width:17px;height:17px}
 .site-foot{padding:0 var(--marg) 56px} /* respiro inferior: o botão flutuante do WhatsApp não cobre o último link */
 
 /* home — 1. composição tipográfica em movimento (ver HomeHero.tsx) */

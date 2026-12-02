@@ -328,6 +328,13 @@ export const SERVICOS: Servico[] = [
 /** WhatsApp comercial — o mesmo link usado no botão flutuante, no menu e nos CTAs. */
 export const WHATSAPP_URL = "https://wa.me/5511920115354";
 
+/** Perfis oficiais da marca (confirmados pelo Gabriel). Só entram aqui perfis que existem de fato —
+ *  alimentam o rodapé, a área Contato e o sameAs do JSON-LD (liga os perfis ao site no Google). */
+export const SOCIAL_LINKS = [
+  { nome: "Instagram", url: "https://www.instagram.com/biel.strategy/" },
+  { nome: "Facebook", url: "https://www.facebook.com/profile.php?id=61589132464151" },
+] as const;
+
 /**
  * Formulário de contato (pré-diagnóstico → Supabase). OCULTO por enquanto, não removido: o
  * componente, a server action e a integração continuam no projeto. Enquanto estiver false,

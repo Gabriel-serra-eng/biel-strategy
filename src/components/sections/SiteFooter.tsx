@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandMark } from "@/components/ui";
+import { SocialLinks } from "@/components/sections/SocialLinks";
 import { SecurityStatus } from "@/components/sections/SecurityStatus";
 import { SafeBrowsingStatus } from "@/components/sections/SafeBrowsingStatus";
 
@@ -17,6 +18,7 @@ export function SiteFooter() {
         <span>Marketing de aquisição · Tecnologia · IA</span>
         <SecurityStatus />
         <SafeBrowsingStatus />
+        <SocialLinks />
         <Link className="fim-legal" href="/politica-de-privacidade">
           Política de Privacidade
         </Link>

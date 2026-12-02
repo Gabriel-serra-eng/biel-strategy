@@ -2,6 +2,7 @@
 
 import { Reveal } from "@/components/ui";
 import { LeadForm } from "@/components/sections/lead-form/LeadForm";
+import { SocialLinks } from "@/components/sections/SocialLinks";
 import { LEAD_FORM_ENABLED, WHATSAPP_URL } from "@/data/site";
 
 interface FechamentoProps {
@@ -52,6 +53,10 @@ export function Fechamento({ titleAs: H = "h2" }: FechamentoProps) {
           <div>
             <span>E-mail profissional</span>
             <a href="mailto:conecta@bielstrategy.com">conecta@bielstrategy.com</a>
+          </div>
+          <div>
+            <span>Redes sociais</span>
+            <SocialLinks />
           </div>
           {/* LinkedIn · GitHub oculto a pedido — sem link real ainda validado. */}
           {/* E-mail anterior (angelicaisanuncios@gmail.com) mantido apenas em histórico/git — não exibido no site. */}
