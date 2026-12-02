@@ -465,7 +465,7 @@ a.btn-primary:hover,a.btn-primary:focus{color:var(--white)}
 .kt-shift{width:150%;margin-left:-25%;will-change:transform}
 .kt-sm .kt-shift{opacity:.5}
 .kt-md .kt-shift{opacity:.82}
-.kt-track{display:flex;width:max-content;animation-timing-function:linear;animation-iteration-count:infinite;will-change:transform}
+.kt-track{display:flex;width:max-content;animation-duration:var(--kt-dur);animation-timing-function:linear;animation-iteration-count:infinite;will-change:transform}
 .kt-esq{animation-name:ktEsq}
 .kt-dir{animation-name:ktDir}
 @keyframes ktEsq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -499,6 +499,31 @@ a.btn-primary:hover,a.btn-primary:focus{color:var(--white)}
 .kt-cta:hover span{transform:translateX(4px)}
 @media(max-width:640px){.kt-cta{width:100%}}
 @media (prefers-reduced-motion:reduce){.kt-track{animation:none !important}}
+/* Telas em pé (celular e tablet na vertical): numa tela estreita e alta a faixa única ficava fina
+   no meio da tela. Aqui TRÁFEGO e PAGO viram duas linhas grandes em sentidos opostos e as letras
+   crescem pela largura, com teto pela altura (telas baixas, como iPhone SE, mantêm o botão visível).
+   Só muda tamanho e composição — o movimento continua 100% em transform (GPU), sem peso extra. */
+.kt-tela-vertical{display:none}
+@media (orientation:portrait) and (max-width:1023px){
+  .kt{padding:100px 0 40px;gap:clamp(24px,4.5vh,44px)}
+  .kt-tela-larga{display:none}
+  .kt-tela-vertical{display:block}
+  .kt-lines{gap:clamp(4px,1vh,10px)}
+  .kt-sm{font-size:min(9vw,4.6vh);font-size:min(9vw,4.6svh)}
+  .kt-md{font-size:min(12vw,6vh);font-size:min(12vw,6svh)}
+  .kt-xl{font-size:min(26vw,13vh);font-size:min(26vw,13svh)}
+  .kt-xl .kt-outline{-webkit-text-stroke-width:3px}
+  .kt-track{animation-duration:var(--kt-dur-v,var(--kt-dur))}
+  .kt-kicker{align-items:flex-start}
+  .kt-kicker i{margin-top:4px}
+  .kt-k-sep{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .kt-k-2{display:block}
+}
+/* celulares baixos (iPhone SE 1ª geração, Androids 360x640): respiros menores para o botão caber na 1ª tela */
+@media (orientation:portrait) and (max-width:1023px) and (max-height:640px){
+  .kt{padding-top:84px;gap:16px}
+  .kt-foot-in{gap:16px}
+}
 
 /* home — 2. resultados na composição Motion/Apogee (ver HomeResultados.tsx) */
 .apg{position:relative;min-height:100svh;display:flex;align-items:center;padding:0 var(--marg);overflow:hidden;background:radial-gradient(ellipse 60% 55% at 72% 45%,rgba(226,29,72,.18),rgba(226,29,72,0) 70%),var(--surface-page)}
