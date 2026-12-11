@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat, Inter } from "next/font/google";
-import { OG_IMAGE, SERVICOS, SITE_META, SITE_URL, SOCIAL_LINKS } from "@/data/site";
+import { GOOGLE_BUSINESS_URL, OG_IMAGE, SERVICOS, SITE_META, SITE_URL, SOCIAL_LINKS } from "@/data/site";
 import { WhatsAppButton } from "@/components/sections/WhatsAppButton";
 import { AttributionCapture } from "@/components/sections/lead-form/AttributionCapture";
 import "./globals.css";
@@ -78,7 +78,7 @@ const jsonLd = {
       url: SITE_URL,
       logo: `${SITE_URL}/brand/eclipse-symbol-512.png`,
       description: SITE_META.description,
-      sameAs: SOCIAL_LINKS.map((s) => s.url),
+      sameAs: [...SOCIAL_LINKS.map((s) => s.url), GOOGLE_BUSINESS_URL],
       email: "conecta@bielstrategy.com",
       telephone: "+5511920115354",
       areaServed: "BR",

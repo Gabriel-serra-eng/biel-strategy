@@ -335,6 +335,9 @@ export const SOCIAL_LINKS = [
   { nome: "Facebook", url: "https://www.facebook.com/bielstrategy.trafegopago" },
 ] as const;
 
+/** Perfil da Empresa no Google (endereço fixo pelo CID). Só entra no sameAs do JSON-LD. */
+export const GOOGLE_BUSINESS_URL = "https://www.google.com/maps?cid=13364594710378545987";
+
 /**
  * Formulário de contato (pré-diagnóstico → Supabase). OCULTO por enquanto, não removido: o
  * componente, a server action e a integração continuam no projeto. Enquanto estiver false,
@@ -368,5 +371,5 @@ export const OG_IMAGE = {
 export const SITE_META = {
   title: "Gabriel Serra | Biel Strategy — Contrate tráfego pago e estratégia digital para negócios locais",
   description:
-    "Estratégia de marketing digital para empresas no Brasil e para brasileiros no exterior: Google Ads, Meta Ads, landing pages e rastreamento para gerar leads e converter.",
+    "Sou o Gabriel Serra e faço anúncios no Google e no Meta para salões, estética e outros negócios locais. Foco em beleza e em trazer clientes pelo WhatsApp.",
 };
